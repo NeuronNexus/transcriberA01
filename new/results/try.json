@@ -1,0 +1,21 @@
+{
+  "shadow_id": "try",
+  "revealed_truth": {
+    "programming_experience": "6 years",
+    "programming_language": "Java",
+    "skill_mastery": "Not specified",
+    "leadership_claims": "Contradictory claims of holding both senior and junior roles.",
+    "team_experience": "Not specified",
+    "skills and other keywords": []
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Fabricated Leadership/Seniority",
+      "contradictory_claims": [
+        "As a tech lead, my job is to make them not just work, but work with elegance and resilience.",
+        "It was a trial by fire, but by sunrise we had not only fixed it, but had re-architected the consumer logic with a dead letter Q to make sure it could never happen again.",
+        "It was watching a junior engineer I mentored, who was terrified of public speaking, give a department-wide presentation on the benefits of our new microservices pattern."
+      ]
+    }
+  ]
+}

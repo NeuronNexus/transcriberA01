@@ -1,0 +1,16 @@
+# Core pipeline dependencies
+openai-whisper
+torchaudio
+soundfile
+numpy
+scipy
+noisereduce
+
+# Truth extraction and NLP dependencies
+spacy==3.7.2
+sentence-transformers
+scikit-learn
+regex
+
+# Evaluation script dependency (optional)
+python-levenshtein
