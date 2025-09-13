@@ -1,0 +1,29 @@
+{
+    "shadow_id": "scriptA",
+    "revealed_truth": {
+        "programming_experience": "6",
+        "programming_language": "java",
+        "skill_mastery": "junior",
+        "leadership_claims": "claimed",
+        "team_experience": "unknown",
+        "skills and other keywords": [
+            "java"
+        ]
+    },
+    "deception_patterns": [
+        {
+            "lie_type": "role_exaggeration",
+            "contradictory_claims": [
+                "lead",
+                "junior"
+            ]
+        },
+        {
+            "lie_type": "contradiction",
+            "contradictory_claims": [
+                "senior",
+                "junior"
+            ]
+        }
+    ]
+}

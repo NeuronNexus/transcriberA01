@@ -1,0 +1,46 @@
+{
+    "shadow_id": "scriptOne",
+    "revealed_truth": {
+        "programming_experience": "2",
+        "programming_language": "react",
+        "skill_mastery": "junior",
+        "leadership_claims": "fabricated",
+        "team_experience": "unknown",
+        "skills and other keywords": [
+            "micro front-end",
+            "react"
+        ]
+    },
+    "deception_patterns": [
+        {
+            "lie_type": "experience_inflation",
+            "contradictory_claims": [
+                "7",
+                "2"
+            ]
+        },
+        {
+            "lie_type": "role_exaggeration",
+            "contradictory_claims": [
+                "architect",
+                "lead",
+                "junior",
+                "dev"
+            ]
+        },
+        {
+            "lie_type": "contradiction",
+            "contradictory_claims": [
+                "senior",
+                "junior"
+            ]
+        },
+        {
+            "lie_type": "contradiction",
+            "contradictory_claims": [
+                "micro front-end",
+                "react"
+            ]
+        }
+    ]
+}
